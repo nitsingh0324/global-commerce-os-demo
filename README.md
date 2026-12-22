@@ -1,4 +1,9 @@
 # global-commerce-os (Public Showcase & Architecture Overview)
+## Live Demo (Cloud API)
+- **Interactive Swagger UI:** [https://global-commerce-os.onrender.com/docs](https://global-commerce-os.onrender.com/docs)
+- **Health Check:** [https://global-commerce-os.onrender.com/health](https://global-commerce-os.onrender.com/health)
+
+*(Note: Hosted on Render free tier; the first request after inactivity may take ~30–50 seconds to wake up.)*
 
 **Autonomous Store-in-a-Box, Cross-Border Fulfillment & FinOps Engine**
 
