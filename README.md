@@ -1,15 +1,16 @@
 # global-commerce-os (Public Showcase & Architecture Overview)
-## Live Demo (Cloud API)
-- **Interactive Swagger UI:** [https://global-commerce-os.onrender.com/docs](https://global-commerce-os.onrender.com/docs)
-- **Health Check:** [https://global-commerce-os.onrender.com/health](https://global-commerce-os.onrender.com/health)
-
-*(Note: Hosted on Render free tier; the first request after inactivity may take ~30–50 seconds to wake up.)*
-
 **Autonomous Store-in-a-Box, Cross-Border Fulfillment & FinOps Engine**
 
 > **Note:** This repository is a **public showcase** containing architecture documentation, API contracts, and verification results. The proprietary Python/FastAPI core engine is hosted in a strictly **private repository** to protect IP and security.
 
 ---
+## Live Demo (Cloud API & Dashboard)
+- **Interactive Control Panel Dashboard:** [https://global-commerce-os.onrender.com/](https://global-commerce-os.onrender.com/)
+- **Interactive Swagger UI (API Docs):** [https://global-commerce-os.onrender.com/docs](https://global-commerce-os.onrender.com/docs)
+- **Health Check:** [https://global-commerce-os.onrender.com/health](https://global-commerce-os.onrender.com/health)
+
+*(Includes persistent SQLite ledger audit history with SHA-256 hash chaining. Hosted on Render free tier; the first request after inactivity may take ~30–50 seconds to wake up.)*
+
 
 ## What It Does
 A dealer connects an empty e-commerce storefront, selects a target market and category, and **`global-commerce-os`** automates the core lifecycle:
